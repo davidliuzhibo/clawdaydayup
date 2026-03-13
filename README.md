@@ -2,6 +2,8 @@
 
 Daily Evolution Engine for OpenClaw and ServerClaw.
 
+[中文说明](./README.zh-CN.md)
+
 `ClawDayDayUp` is the public/project name.  
 `龙虾天天向上` is the Chinese brand name.
 
