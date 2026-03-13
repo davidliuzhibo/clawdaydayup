@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clawdaydayup"
+version = "0.1.0"
+description = "ClawDayDayUp: daily evolution engine for OpenClaw and ServerClaw."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ServerClaw Team" }
+]
+keywords = ["clawdaydayup", "openclaw", "serverclaw", "agent", "evolution", "skills", "automation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/davidliuzhibo/clawdaydayup"
+Repository = "https://github.com/davidliuzhibo/clawdaydayup"
+Issues = "https://github.com/davidliuzhibo/clawdaydayup/issues"
+Documentation = "https://github.com/davidliuzhibo/clawdaydayup/tree/main/docs"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+clawdaydayup = "serverclaw_evolution_matrix.cli:main"
+serverclaw-evolution-matrix = "serverclaw_evolution_matrix.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+serverclaw_evolution_matrix = ["templates/*.json"]

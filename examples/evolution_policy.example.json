@@ -1,0 +1,78 @@
+{
+  "enabled": true,
+  "auto_install": true,
+  "max_installs_per_cycle": 10,
+  "adaptive_install_limit_enabled": true,
+  "adaptive_high_score_threshold": 0.85,
+  "adaptive_install_limit_max": 20,
+  "min_score": 0.45,
+  "skip_unchanged_installs": true,
+  "source_round_robin_enabled": true,
+  "failed_retry_backoff_enabled": true,
+  "failed_retry_base_minutes": 60,
+  "failed_retry_max_minutes": 1440,
+  "goal_tags": [
+    "automation",
+    "productivity",
+    "research",
+    "coding",
+    "agent"
+  ],
+  "strategic_focus_terms": [
+    "media",
+    "content",
+    "video",
+    "image",
+    "design",
+    "marketing",
+    "campaign",
+    "seo",
+    "social",
+    "publishing",
+    "brand",
+    "distribution"
+  ],
+  "strategic_bonus_cap": 0.18,
+  "duplicate_penalty_enabled": true,
+  "duplicate_penalty_cap": 0.18,
+  "usage_feedback_bonus_cap": 0.12,
+  "usage_feedback_similarity_bonus_cap": 0.08,
+  "allowed_domains": [
+    "github.com",
+    "raw.githubusercontent.com",
+    "clawhub.ai",
+    "evomap.ai"
+  ],
+  "catalog_sources": [
+    {
+      "name": "openclaw_usecases_repo",
+      "type": "openclaw_usecases_repo",
+      "repo_url": "https://github.com/hesamsheikh/awesome-openclaw-usecases.git"
+    },
+    {
+      "name": "awesome_openclaw_skills_repo",
+      "type": "awesome_openclaw_skills_repo",
+      "repo_url": "https://github.com/sundial-org/awesome-openclaw-skills.git"
+    },
+    {
+      "name": "clawhub_catalog",
+      "type": "catalog_url",
+      "url": "https://clawhub.ai/api/v1/skills/"
+    },
+    {
+      "name": "evomap_ranked_assets",
+      "type": "catalog_url",
+      "url": "https://evomap.ai/a2a/assets/ranked"
+    },
+    {
+      "name": "skillhub_tencent_catalog",
+      "type": "skillhub_tencent_catalog",
+      "url": "https://skillhub.tencent.com"
+    },
+    {
+      "name": "serverclaw_seed",
+      "type": "local_catalog",
+      "path": "data/integrations/evolution_seed_catalog.json"
+    }
+  ]
+}
